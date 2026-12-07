@@ -1,8 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { api } from "../Api";
-import { useAuth } from "../Context/AuthContext";
-import { formatDate, STATUS_LABELS } from "../Utils";
+import { useAuth } from "../context/AuthContext";
+import { formatDate, STATUS_LABELS } from "../utils";
 
 function CandidateDashboard() {
   const { user } = useAuth();
