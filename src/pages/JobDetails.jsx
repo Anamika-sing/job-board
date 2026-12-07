@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
-import { api } from "../api";
+import { api } from "../Api";
 import { useAuth } from "../context/AuthContext";
 import { formatDate } from "../utils";
 
