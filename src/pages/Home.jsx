@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Hero from "../components/hero";
+import Hero from "../components/Hero";
 import JobCard from "../components/JobCard";
 import { api } from "../Api";
 
