@@ -6,7 +6,7 @@ import ProtectedRoute from "./components/ProtectedRoute";
 
 import Home from "./pages/Home";
 import Jobs from "./pages/Jobs";
-import JobDetails from "./pages/Jobdetails";
+import JobDetails from "./pages/JobDetails";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import ApplyJob from "./pages/ApplyJob";
