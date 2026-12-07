@@ -5,8 +5,8 @@ import Navbar from "./components/Navbar";
 import ProtectedRoute from "./components/ProtectedRoute";
 
 import Home from "./pages/Home";
-import Jobs from "./pages/jobs";
-import JobDetails from "./pages/jobdetails";
+import Jobs from "./pages/Jobs";
+import JobDetails from "./pages/Jobdetails";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
 import ApplyJob from "./pages/ApplyJob";
