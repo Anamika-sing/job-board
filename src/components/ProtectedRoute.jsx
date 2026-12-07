@@ -1,5 +1,5 @@
 import { Navigate, useLocation } from "react-router-dom";
-import { useAuth } from "../Context/AuthContext";
+import { useAuth } from "../context/AuthContext";
 
 // role="candidate" ya role="employer" do to sirf wahi role page khol sakta hai
 function ProtectedRoute({ children, role }) {
